@@ -1,0 +1,379 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+  background-color: #0e0e0e;
+}
+
+h3, p, li {
+  color: rgba(245, 222, 179, 0.8);
+}
+
+html {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  color: wheat;
+}
+
+.view-1 {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem 4rem;
+}
+.view-1 img {
+  width: 80%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.view-1 h1 {
+  font-size: 3.5rem;
+  text-align: center;
+  font-weight: 100;
+}
+.view-1 p {
+  text-align: center;
+  font-weight: 100;
+  font-size: 1.2rem;
+  line-height: 1.6;
+  margin: 0.9rem 0;
+  opacity: 0.6;
+}
+.view-1 br {
+  display: none;
+}
+.view-1 .service {
+  padding-top: 1rem;
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+}
+.view-1 .service svg {
+  border: darkgrey solid 1px;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+}
+.view-1 .service p {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.view-2 {
+  width: 100%;
+  padding: 1.5rem 2rem;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+}
+.view-2 .marque {
+  display: flex;
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+  padding-bottom: 1rem;
+}
+.view-2 .marque::after {
+  content: "";
+  height: 100%;
+  width: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-image: linear-gradient(to right, #0e0e0e, transperent);
+}
+.view-2 .marque .text {
+  display: flex;
+  gap: 3rem;
+  padding: 0 1.5rem;
+  animation: marquee 20s linear infinite both;
+}
+.view-2 .marque .text p {
+  font-size: 2rem;
+  font-weight: 300;
+}
+.view-2 .cards {
+  padding-top: 1.5rem;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+.view-2 .cards .card-1, .view-2 .cards .card-2, .view-2 .cards .card-3 {
+  background-color: #181716;
+  width: 100%;
+  padding: 2rem 2rem;
+  display: flex;
+  flex-direction: column;
+  border: darkgrey solid 1px;
+  border-radius: 5px;
+}
+.view-2 .cards .card-1 h1, .view-2 .cards .card-2 h1, .view-2 .cards .card-3 h1 {
+  font-weight: 300;
+}
+.view-2 .cards .card-1 h4, .view-2 .cards .card-2 h4, .view-2 .cards .card-3 h4 {
+  font-weight: 300;
+}
+.view-2 .cards .card-1 p, .view-2 .cards .card-2 p, .view-2 .cards .card-3 p {
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+  font-weight: 100;
+}
+.view-2 .cards .card-1 .arrow, .view-2 .cards .card-2 .arrow, .view-2 .cards .card-3 .arrow {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  padding-top: 1.5rem;
+}
+.view-2 .cards .card-1 .arrow svg, .view-2 .cards .card-2 .arrow svg, .view-2 .cards .card-3 .arrow svg {
+  border: darkgrey solid 1px;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+}
+.view-2 .cards .card-1 .arrow p, .view-2 .cards .card-2 .arrow p, .view-2 .cards .card-3 .arrow p {
+  font-size: 1rem;
+  padding-left: 1rem;
+}
+
+.view-3 {
+  width: 100%;
+  padding: 1.5rem 2rem;
+}
+.view-3 h1 {
+  text-align: center;
+  font-weight: 300;
+  font-size: 2.5rem;
+}
+.view-3 .see-all {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.view-3 .see-all svg {
+  border: darkgrey solid 1px;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+}
+.view-3 .see-all p {
+  font-size: 1rem;
+  padding: 1.5rem;
+}
+.view-3 .images {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.view-3 .images h3 {
+  font-weight: 400;
+  font-size: 1.1rem;
+}
+.view-3 .images p {
+  font-weight: 500;
+  font-size: 1rem;
+}
+.view-3 .images .img1, .view-3 .images .img2, .view-3 .images .img3, .view-3 .images .img4 {
+  border: rgba(245, 222, 179, 0.5) 1px solid;
+  position: relative;
+}
+.view-3 .images img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.view-3 .images .product-info {
+  width: 90%;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0));
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: rgba(255, 255, 255, 0.18) 1px solid;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.5rem;
+  border-radius: 5px;
+  position: absolute;
+  left: 5%;
+  bottom: 5%;
+}
+
+.view-4 {
+  width: 100%;
+  padding: 2.5rem 2rem;
+  position: relative;
+}
+.view-4 h4 {
+  text-align: center;
+  font-weight: 300;
+  font-size: 1rem;
+  padding: 1rem 0.5rem;
+}
+.view-4 h1 {
+  text-align: center;
+  font-size: 6rem;
+  font-weight: 300;
+  line-height: 1em;
+}
+.view-4 h1 span {
+  font-style: italic;
+}
+.view-4 p {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 1.2rem;
+  line-height: 2em;
+  margin-bottom: 10%;
+}
+.view-4 svg {
+  border: darkgrey solid 1px;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+}
+.view-4 .start {
+  position: absolute;
+  left: 4%;
+  top: 28%;
+}
+.view-4 .arrow {
+  padding: 1rem;
+}
+.view-4 .arrow .line {
+  width: 1px;
+  height: 50px;
+  background-color: rgba(255, 255, 255, 0.3);
+}
+.view-4 .timeline {
+  margin: 0 auto;
+  max-width: 100%;
+  padding: 25px;
+  display: grid;
+  color: #fff;
+  grid-template-columns: 1fr 3px 1fr;
+}
+.view-4 .timeline .timeline__component {
+  margin: 0 20px 20px 20px;
+}
+.view-4 .timeline .timeline__component--bg {
+  margin: 3rem;
+  color: wheat;
+  background-color: white;
+  padding: 2rem;
+  background: rgba(28, 28, 28, 0.95);
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+  border-radius: 5px;
+  font-size: 10px;
+  border: rgba(54, 54, 54, 0.85) 1px solid;
+}
+.view-4 .timeline .timeline__component--bg h2 {
+  color: wheat;
+  font-size: 1em;
+  font-weight: 100;
+  margin-bottom: -15px;
+}
+.view-4 .timeline .timeline__component--bottom {
+  margin-bottom: 0;
+}
+.view-4 .timeline .timeline__date--right {
+  text-align: right;
+}
+.view-4 .timeline .timeline__middle {
+  position: relative;
+  background: #fff;
+}
+.view-4 .timeline .timeline__point {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translate(-50%);
+  width: 15px;
+  height: 15px;
+  background: white;
+  border-radius: 50%;
+}
+.view-4 .timeline .timeline__point--bottom {
+  top: initial;
+  bottom: 0;
+}
+.view-4 .timeline .timeline__title p {
+  text-align: left;
+  margin-top: 0;
+  font-size: 0.8rem;
+}
+.view-4 .timeline .timeline__paragraph h3 {
+  font-size: 1.5rem;
+  font-weight: 300;
+}
+.view-4 .timeline .timeline__paragraph p {
+  text-align: justify;
+  font-weight: 300;
+  line-height: 1.5;
+  font-size: 1rem;
+}
+.view-4 .timeline .timeline__paragraph ul {
+  font-size: 1rem;
+  margin-left: 1.5rem;
+  padding: 1rem;
+  font-weight: 300;
+  line-height: 3;
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+@media (min-width: 1020px) {
+  html {
+    font-size: clamp(16px, 1vw, 20px);
+  }
+  .view-1 img {
+    width: 27%;
+  }
+  .view-1 h1 {
+    font-size: 8.5rem;
+  }
+  .view-1 p {
+    font-size: 1.5rem;
+  }
+  .view-1 p br {
+    display: block;
+  }
+  .view-2 .marque {
+    width: 100%;
+  }
+  .view-2 .cards {
+    padding-top: 5rem;
+    display: flex;
+    flex-direction: row;
+  }
+  .view-3 .sel-work {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 1.5rem;
+  }
+  .view-3 .images {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    padding: 1rem 1rem;
+    gap: 1.5rem;
+  }
+  .view-3 .images .img1, .view-3 .images .img2, .view-3 .images .img3, .view-3 .images .img4 {
+    flex-basis: 49%;
+  }
+}/*# sourceMappingURL=style.css.map */

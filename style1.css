@@ -1,0 +1,8 @@
+li::after
+{
+  content:"@";
+}
+li::before
+{
+  content:"*";
+}
